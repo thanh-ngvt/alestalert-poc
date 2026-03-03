@@ -1,0 +1,11 @@
+name: "POC Frequency Rule"
+type: frequency
+index: extra*
+num_events: 3
+timeframe:
+  days: 1 
+filter:
+- term:
+    level.keyword: "ERROR"
+alert:
+- "debug"
